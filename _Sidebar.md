@@ -1,0 +1,16 @@
+* EN
+  * [index](https://github.com/NULL-header/blogger-styling/wiki/EN-index)
+  * [pre-styled](https://github.com/NULL-header/blogger-styling/wiki/EN-pre-styled-about)
+    * [animated-details](https://github.com/NULL-header/blogger-styling/wiki/EN-pre-styled-animated-details)
+  * [pure](https://github.com/NULL-header/blogger-styling/wiki/EN-pure-about)
+    * [animated-details](https://github.com/NULL-header/blogger-styling/wiki/EN-pure-animated-details)
+  * [Contribute](https://github.com/NULL-header/blogger-styling/wiki/EN-Contribute-about)
+    * [build](https://github.com/NULL-header/blogger-styling/wiki/EN-Contribute-build)
+* JP
+  * [index](https://github.com/NULL-header/blogger-styling/wiki/JP-index)
+  * [pre-styled](https://github.com/NULL-header/blogger-styling/wiki/JP-pre-styled-about)
+    * [animated-details](https://github.com/NULL-header/blogger-styling/wiki/JP-pre-styled-animated-details)
+  * [pure](https://github.com/NULL-header/blogger-styling/wiki/JP-pure-about)
+    * [animated-details](https://github.com/NULL-header/blogger-styling/wiki/JP-pure-animated-details)
+  * [Contribute](https://github.com/NULL-header/blogger-styling/wiki/JP-Contribute-about)
+    * [build](https://github.com/NULL-header/blogger-styling/wiki/JP-Contribute-build)
